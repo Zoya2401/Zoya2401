@@ -26,9 +26,9 @@ Tobii 眼动输入 + 全向底盘 + 六轴机械臂 + Unity 交互原型。
 
 `Unity` `C#` `Tobii SDK` `IK` `眼动交互`
 
-**[→ 代码与设计文档](https://github.com/YOUR_USERNAME/eye-controlled-fetching-system)**
+**[→ 代码与设计文档](https://github.com/Zoya2401/eye-controlled-fetching-system)**
 
-<img src="https://github.com/YOUR_USERNAME/eye-controlled-fetching-system/raw/main/docs/figures/render-main.png" width="100%">
+<img src="https://github.com/Zoya2401/eye-controlled-fetching-system/raw/main/docs/figures/render-main.png" width="100%">
 
 </td>
 <td width="50%" valign="top">
@@ -80,4 +80,4 @@ Tobii 眼动输入 + 全向底盘 + 六轴机械臂 + Unity 交互原型。
 
 ---
 
-<sub>📌 这个主页由 <code>YOUR_USERNAME/YOUR_USERNAME</code> 仓库的 README.md 渲染，设置方法见同目录 `PUSH_GUIDE.md`。</sub>
+<sub>📌 这个主页由 <code>Zoya2401/Zoya2401</code> 仓库的 README.md 渲染，设置方法见同目录 `PUSH_GUIDE.md`。</sub>
